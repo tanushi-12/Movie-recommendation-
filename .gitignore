@@ -16,3 +16,14 @@ similarity.pkl
 # OS files
 .DS_Store
 Thumbs.db
+
+# models
+clip_text_embeddings.pkl
+movies.pkl
+
+# datasets 
+tmdb_5000_movies.csv
+tmdb_5000_credits.csv
+
+# VS Code
+.vscode/
